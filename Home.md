@@ -21,11 +21,13 @@ The narrative of climate action and profit is enticing to people of all walks of
 
 ### Don't obsess over DRY
 
-"Do-it-all-components" and abstractions make you feel like a genius, reduce total lines of code, and can be really awesome... _until they aren't._ Granted, boilerplate and repetitive code can feel _tedious,_ but it is almost always easier to rework— compared to hacking an abstraction to fit an unforeseen use-case.
+"Do-it-all-components" and abstractions make you feel like a genius, reduce total lines of code, and reduce boilerplate._ But it is almost always easier to refactor and debug flat, isolated code, compared to abstract multi-purpose code.
 
-In addition, even when well done, abstract code always requires extra time and energy for newcomers to understand. In the React context, every level of abstraction means another node in the component tree. Over time, this depth can make code difficult to navigate and maintain.
+Abstract code always requires extra time and energy for newcomers to understand. In the React context, every level of abstraction means another node in the component tree. Over time, this depth can make code difficult to navigate and maintain.
 
-One practical way to deal with this: don't create abstractions prematurely, wait until you actually have some boilerplate to clean up!
+One practical way to deal with this:
+- don't create abstractions prematurely, wait until you actually have some boilerplate to clean up!
+- when you do make abstractions, keep them small & composeable.
 
 **Required watching [https://overreacted.io/the-wet-codebase/](https://overreacted.io/the-wet-codebase/)**
 
@@ -176,3 +178,6 @@ const emitEvent = (params) => {
   props.onEvent({ id: params.id, value: params.value });
 };
 ```
+
+### Prefer named exports over default exports.
+See [this article](https://basarat.gitbook.io/typescript/main-1/defaultisbad) for reasons why 'default is bad'.
