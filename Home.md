@@ -131,7 +131,7 @@ Props and configs might reduce lines of code, but are difficult to refactor and 
 
 ### Do not destructure `props`
 
-This helps to prevent name-clashes, demonstrate where a function or value originates, avoids big blocks of code when a component has many props, and requires less refactoring when things props are renamed or removed.
+This helps to prevent name-clashes, demonstrate where a function or value originates, avoids big blocks of code when a component has many props, and requires less refactoring when things are renamed or removed.
 
 ```tsx
 // 💚
