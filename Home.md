@@ -15,13 +15,7 @@ Do not assume that our users are all young healthy English-speaking crypto-nativ
 - Good color contrast, large text
 - Complete support for tab-navigation
 
-### Don't obsess over DRY
-
-"Do-it-all-components" and abstractions make you feel like a genius, reduce total lines of code, and reduce boilerplate._ But abstract code always requires extra time and energy for newcomers to understand.
-
-One practical way to deal with this:
-- don't create abstractions prematurely, wait until you actually have some boilerplate to clean up!
-- when you do make abstractions, keep them small & composeable.
+### DRY vs WET
 - It's OK to copy-paste sometimes!
 
 **Required watching [https://overreacted.io/the-wet-codebase/](https://overreacted.io/the-wet-codebase/)**
