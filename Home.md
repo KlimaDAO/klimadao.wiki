@@ -84,6 +84,23 @@ main {
 </div>
 ```
 
+### Prefer plain CSS
+It's easy to do dynamic and conditional styles with `cx` ([classnames](https://github.com/JedWatson/classnames#usage)) or in some cases, [data-attributes](https://css-tricks.com/a-complete-guide-to-data-attributes/#styling).
+
+```jsx
+// example of conditional className
+<button
+  className={cx({ disabled: !!props.disabled }, styles.button)}
+/>;
+
+// example of data driven attributes
+<div
+  className={styles.colorChanger}
+  data-hex={state.hex}
+  data-variant={props.variant}
+/>;
+```
+
 ### Composition > configuration
 
 Props and configs might reduce lines of code, but are difficult to refactor and lead to big complex components.
