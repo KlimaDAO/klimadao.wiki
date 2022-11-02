@@ -32,7 +32,9 @@ It should be easy to roll-back, cherry-pick, or revert commits. It should be cle
 
 ### NO merge commits!
 
-These can be avoided by using a rebase-merge approach, and by rebasing your feature branch to `staging` before opening a PR. Production (`main`) and staging should have identical commit histories.
+Rebase often with `git pull --rebase origin staging`
+
+Production (`main`) and staging should have identical commit histories.
 
 PRs are squash-merged to staging, and staging is rebase-merged to main.
 
