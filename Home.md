@@ -1,46 +1,13 @@
 # Contribution & Style Guide
-Here are a few disparate thoughts & motivations. The intent here is to help us devs get aligned on the style and quality of our contributions.
-
-## Philosophy
-
-Our first priority is, of course, security and correctness. Our app is used by tens of thousands of people to move large sums of wealth.
-
-However, we are also operating as a DAO. The enthusiasm of our community is our greatest strength. For these reasons, we should also prioritize _dev happiness._ We should avoid bogging ourselves down and making it difficult for newcomers to contribute. We should be able to ship fixes and features quickly.
-
-### A11y and i18n is important.
-
-Do not assume that our users are all young healthy English-speaking crypto-natives.
-
-- Proper screen-readable html attributes and alt text
-- Good color contrast, large text
-- Complete support for tab-navigation
-
-### DRY vs WET
-- It's OK to copy-paste sometimes!
-
-**Required watching [https://overreacted.io/the-wet-codebase/](https://overreacted.io/the-wet-codebase/)**
-
-### Avoid dependencies.
-
-This is a difficult area where dev-happiness and security are at odds. With Next.js, TypeScript, Emotion, and Ethers.js, we have everything we need to build anything we want. Please don't go installing `react-modal` `react-button` `react-tab` `react-paginate` `react-blah-blah-blah`
-
-Careful exceptions are made for really frustrating stuff like accessible/responsive tooltips (`tippy.js`) and icons (`@mui/icons`)
-
 ## Git Conventions
 
 It should be easy to roll-back, cherry-pick, or revert commits. It should be clear where a feature was added, which PR added it, and which release included it.
 
-### NO merge commits!
+### NO merge commits on staging or main
 
-Rebase often with `git pull --rebase origin staging`
+Rebase your working branches *every day* with `git pull --rebase origin staging`
 
-Production (`main`) and staging should have identical commit histories.
-
-PRs are squash-merged to staging, and staging is rebase-merged to main.
-
-### NO working commits (squash-merge PRs)
-
-Making many small commits are great and appreciated by PR reviewers and are generally a good dev practice. But they should not appear on staging or main branches. Feature branches / PRs are squashed and merged to staging as a single, well-named commit.
+PRs are squash-merged to staging, and staging is rebase-merged to main (No merge commits).
 
 ## Code conventions
 
@@ -135,7 +102,7 @@ Props and configs might reduce lines of code, but are difficult to refactor and 
 </PageContainer>
 ```
 
-### Do not destructure props
+### Do not de-structure props
 
 This helps to prevent name-clashes, demonstrate where a function or value originates, avoids big blocks of code when a component has many props, and requires less refactoring when things are renamed or removed.
 
@@ -187,3 +154,6 @@ const emitEvent = (params) => {
 
 ### Prefer named exports over default exports.
 See [this article](https://basarat.gitbook.io/typescript/main-1/defaultisbad) for reasons why 'default is bad'.
+
+### Submit dependency changes in a standalone PR
+Do not make changes to package.json or package-lock.json in any other PR.
