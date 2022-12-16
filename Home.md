@@ -147,10 +147,19 @@ See [this article](https://basarat.gitbook.io/typescript/main-1/defaultisbad) fo
 
 ## Process & Workflow
 
-### Git
+### Git conventions
 It should be easy to roll-back, cherry-pick, or revert commits. It should be clear where a feature was added, which PR added it, and which release included it. PRs are squash-merged to staging, and staging is rebase-merged to main (no merge commits).
 
 Rebase your working branches *every day* with `git pull --rebase origin staging`. Rebase is preferred to merge as it makes commit-by-commit code-review easier.
+
+### QA workflow
+When a PR is ready (after you have tested it yourself), QA and code-review can happen in parallel.
+- Tag our QA manager (Shimon) as a reviewer.
+- Add the "QA needed" label to the PR.
+- Tag other code reviewers
+
+The QA manager will add any findings as PR review comments.
+When the QA manager believes it is production ready, they set the label to "QA done"
 
 ### Submit dependency changes in a standalone PR
 Do not make changes to package.json or package-lock.json in any other PR.
