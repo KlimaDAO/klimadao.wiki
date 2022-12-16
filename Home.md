@@ -1,14 +1,4 @@
 # Contribution & Style Guide
-## Git Conventions
-
-It should be easy to roll-back, cherry-pick, or revert commits. It should be clear where a feature was added, which PR added it, and which release included it.
-
-### NO merge commits on staging or main
-
-Rebase your working branches *every day* with `git pull --rebase origin staging`
-
-PRs are squash-merged to staging, and staging is rebase-merged to main (No merge commits).
-
 ## Code conventions
 
 ### Margin Considered Harmful
@@ -154,6 +144,13 @@ const emitEvent = (params) => {
 
 ### Prefer named exports over default exports.
 See [this article](https://basarat.gitbook.io/typescript/main-1/defaultisbad) for reasons why 'default is bad'.
+
+## Process & Workflow
+
+### Git
+It should be easy to roll-back, cherry-pick, or revert commits. It should be clear where a feature was added, which PR added it, and which release included it. PRs are squash-merged to staging, and staging is rebase-merged to main (no merge commits).
+
+Rebase your working branches *every day* with `git pull --rebase origin staging`. Rebase is preferred to merge as it makes commit-by-commit code-review easier.
 
 ### Submit dependency changes in a standalone PR
 Do not make changes to package.json or package-lock.json in any other PR.
