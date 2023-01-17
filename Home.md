@@ -148,9 +148,32 @@ See [this article](https://basarat.gitbook.io/typescript/main-1/defaultisbad) fo
 ## Process & Workflow
 
 ### Git conventions
-It should be easy to roll-back, cherry-pick, or revert commits. It should be clear where a feature was added, which PR added it, and which release included it. PRs are squash-merged to staging, and staging is rebase-merged to main (no merge commits).
+Name your branches using this pattern: `[nickname]/[issue#]-[meaningful-branch-name]`
+For example, `atmos/123-fix-retirement-bug`
 
 Rebase your working branches *every day* with `git pull --rebase origin staging`. Rebase is preferred to merge as it makes commit-by-commit code-review easier.
+
+PRs are squash-merged to staging, and staging is rebase-merged to main (no merge commits).
+
+### Feature flagging
+
+Use feature flags to keep PRs small and reviewable. It's OK to put unfinished UI on production, just flag it so it's hidden!
+
+```ts
+// import from app/featureFlags or site/featureFlags
+import { features } from "lib/featureFlags"
+
+export const Example = () => {
+  if (features.newFeatureFlagKey) {
+    return <NewFeature />
+  }
+
+  return <ExistingCode />
+}
+```
+
+Adding new feature flags to `@klimadao/lib/featureFlags` should be self-explanatory. Import them and use them to hide unfinished or untested UIs from production users. 
+
 
 ### QA workflow
 When a PR is ready (after you have tested it yourself), QA and code-review can happen in parallel.
