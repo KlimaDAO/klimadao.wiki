@@ -98,7 +98,7 @@ This helps to prevent name-clashes, demonstrate where a function or value origin
 
 ```tsx
 // 💚
-const MyButton: FC<Props> = (props) => {
+const MyButton = (props: MyButtonProps) => {
   <button onClick={props.onClick}>{props.children}</button>;
 };
 ```
