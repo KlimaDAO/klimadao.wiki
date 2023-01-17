@@ -103,7 +103,7 @@ const MyButton = (props: MyButtonProps) => {
 };
 ```
 
-### Use a onEvent/handleEvent naming convention.
+### Use an "onEvent"/"handleEvent" naming convention.
 
 I.e. props start with `on` and handlers functions start with `handle`
 
