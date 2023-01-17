@@ -121,7 +121,7 @@ const ClickTracker = (props) => {
 
 ### Provide a return type for any functions that have a return value.
 
-Example: easy to assume this is a number, but it's not! Explicit return types prevent confusion. For functional React components, use the `FC<Props>` interface.
+Example: easy to assume this is a number, but it's not! Explicit return types prevent confusion.
 
 ```tsx
 // 💚
@@ -130,7 +130,7 @@ const getQuantity = (): string => {
 };
 
 // 💚
-const MyButton = (props): FC<Props> => <button {...props} />;
+const MyButton = (props: MyButtonProps): FC<Props> => <button {...props} />;
 ```
 
 ### Prefer `params` objects over multiple arguments
