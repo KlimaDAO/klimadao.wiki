@@ -22,7 +22,8 @@ Get USDC on Mumbai:
 ## Prepare Localhost
 ✅ With your prepared tokens you can now run localhost with `npm run dev-carbonmark` and connect your wallet with Mumbai during development.
 
-**Change localhost to Mainnet:**
+#### **Change localhost to Mainnet:**
+In case you want to develop with Mainnet:
 In the file `carbonmark/lib/constants.ts` change the `DEFAULT_NETWORK` to `"mainnet"`
 => see the lines [here](https://github.com/KlimaDAO/klimadao/blob/staging/carbonmark/lib/constants.ts#L61)
 
