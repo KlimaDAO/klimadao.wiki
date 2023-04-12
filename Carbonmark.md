@@ -46,19 +46,19 @@ When you encounter problems, you might want to check the API endpoints directly 
 
 **Single Project:** 
 - `https://api.carbonmark.com/api/projects/<KEY-VINTAGE>` e.g. https://api.carbonmark.com/api/projects/VCS-191-2008
-- => https://www.carbonmark.com/projects/VCS-191-2008
+- **Frontend Result: =>** https://www.carbonmark.com/projects/VCS-191-2008
 
 **Categories:** 
 - https://api.carbonmark.com/api/categories
-- => relevant for the project filters
+- => relevant for the project filters on https://www.carbonmark.com/projects
 
 **Countries:** 
 - https://api.carbonmark.com/api/countries
-- => relevant for the project filters
+- => relevant for the project filters on https://www.carbonmark.com/projects
 
 **Vintages:** 
 - https://api.carbonmark.com/api/vintages
-- => relevant for the project filters
+- => relevant for the project filters on https://www.carbonmark.com/projects
 
 **Purchases:** 
 - `https://api.carbonmark.com/api/purchases/<HASH>` e.g. https://api.carbonmark.com/api/purchases/0x7ae9d478700a792f644d05b73f649d9d83393978bcc2d0fa0b44031bab414315
