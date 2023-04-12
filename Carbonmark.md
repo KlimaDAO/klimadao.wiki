@@ -14,7 +14,7 @@ Get Matic on Mumbai:
 
 ### USDCs
 
-Get USDC on Mumbai:
+Get the correct USDCs on Mumbai which work with Carbonmark Testnet:
 - https://mumbai.polygonscan.com/address/0x284A5F4d90a49F7eb21C055eA3C824603314B1E7#writeContract
 - connect your wallet
 - Use the "mint" function
