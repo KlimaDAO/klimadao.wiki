@@ -74,7 +74,8 @@ When you encounter problems, you might want to check the API endpoints directly 
 
 The backend API collects the data for the carbonmark projects and users from several subgraphs.
 
-**Main Cabonmark Subgraph**
+### Mainnet
+**Cabonmark Subgraph**
 * https://api.thegraph.com/subgraphs/name/najada/marketplace-matic
 
 **Subgraphs Carbonmark Backend uses:**
