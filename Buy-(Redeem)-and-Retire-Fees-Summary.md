@@ -7,7 +7,7 @@ RA = Retirement Aggregator
 
 |                                                                        | SushiSwap | Toucan | C3     | KlimaDAO RA |
 |-------------------------------------------------|-------------|---------|--------|----------------|
-| Swap to pool token<br>(per swap)              | 0.3%          |              |        |             |
+| Swap to pool token (per swap)              | 0.3%          |              |        |             |
 | Default Redeem from any pool                     |              | 0%         | 0%       |             |
 | Selective Redeem from BCT                          |                   | 25%        |        |             |
 | Selective Redeem from NCT                          |                  | 10%        |        |             |
