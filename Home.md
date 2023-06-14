@@ -186,3 +186,18 @@ When the QA manager believes it is production ready, they set the label to "QA d
 
 ### Submit dependency changes in a standalone PR
 Do not make changes to package.json or package-lock.json in any other PR.
+
+## Translation / localization / i18n
+For localization we use lingui.js
+Lingui auto-generates source string files in the `/locale` folder for each package.
+The string id for a tagged message is auto-generated, so all developers need to do is wrap in a lingui tag!
+```ts
+<MyComponent
+  label={t`I am a tagged string, translate me`}
+/>
+
+<button>
+  <Trans>I am a tagged string, translate me</Trans>
+</button>
+```
+All staging, preview and local builds include a language called "Pseudo" which can be used more easily spot untranslated strings, or to identify the underlying string id for tagged strings.
