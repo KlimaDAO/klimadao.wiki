@@ -205,7 +205,7 @@ import { t, Trans } from "@lingui/macro";
 </button>
 ```
 
-All staging, preview and local builds include a language called "Pseudo" which can be used more easily spot untranslated strings, or to identify the underlying string `id`.
+All staging, preview and local builds include a language called "Pseudo" which can be used more easily spot untranslated strings, or to identify the underlying string `id`. This is very useful if you have trouble finding a specific string tag in the codebase.
 
 ### Why am I seeing string_ids in my preview build?
 This is a common mistake. Run `npm run extract-strings:dev` from the repository root. This will update the `en` and `pseudo` strings for all packages. When you merge your work to staging, the bot will generate ids for the other locales.
