@@ -85,7 +85,7 @@ The backend API collects the data for the carbonmark projects and users from sev
 * https://api.thegraph.com/subgraphs/name/klimadao/klimadao-pairs
 * https://api.thegraph.com/subgraphs/name/klimadao/polygon-bridged-carbon
 
-## Authentication:
+## Authentication
 
 The Carbonmark API uses Challenge Response authentication (https://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication)
 
