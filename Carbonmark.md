@@ -89,7 +89,7 @@ The backend API collects the data for the carbonmark projects and users from sev
 
 The Carbonmark API uses Challenge Response authentication (https://en.wikipedia.org/wiki/Challenge%E2%80%93response_authentication)
 
-The login/verify flow is as follows:
+The login/verify flow is as follows
 
 1. Users call /users/login and receives a random nonce
 2. We create a sentence the following way: Sign to authenticate ownership and edit your Carbonmark profile 💚\n\nSignature nonce: ${nonce}
