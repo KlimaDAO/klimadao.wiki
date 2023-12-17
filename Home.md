@@ -147,9 +147,9 @@ See [this article](https://basarat.gitbook.io/typescript/main-1/defaultisbad) fo
 
 ---
 
-## Process & Workflow
+# Process & Workflow
 
-### Git conventions
+## Git conventions
 Name your branches using this pattern: `[nickname]/[issue#]-[meaningful-branch-name]`
 For example, `atmos/123-fix-retirement-bug`
 
@@ -157,7 +157,7 @@ Rebase your working branches *every day* with `git pull --rebase origin staging`
 
 PRs are squash-merged to staging, and staging is rebase-merged to main (no merge commits).
 
-### Feature flagging
+## Feature flagging
 
 Use feature flags to keep PRs small and reviewable. It's OK to put unfinished UI on production, just flag it so it's hidden!
 
@@ -176,6 +176,7 @@ export const Example = () => {
 
 Adding new feature flags to `@klimadao/lib/featureFlags` should be self-explanatory. Import them and use them to hide unfinished or untested UIs from production users. 
 
+## Pull Requests
 
 ### QA workflow
 When a PR is ready (after you have tested it thoroughly yourself!), QA and code-review can happen in parallel.
@@ -189,11 +190,11 @@ When the QA manager believes it is production ready, they set the label to "QA d
 ### Submit dependency changes in a standalone PR
 Do not make changes to package.json or package-lock.json in any other PR.
 
-### Production Bugs, Hotfixes & Releases
+## Oh No, Something Broke... *(Production Bugs, Hotfixes & Releases)*
 
-This section offers an overview so we are aligned on what options there are for fixing urgent issues on production. If the issue is not in production, or not urgent, just put up a PR
+**This section offers an overview so we are aligned on what options there are for fixing urgent issues on production. If the issue is not in production, or not urgent, just put up a PR**
 
-#### Options for fixing `carbonmark-api` bugs:
+### Carbonmark API 
 
 A1. Major, minor, patch release
 
@@ -223,7 +224,7 @@ A5. Vercel rollback or git commit revert
 
 Be careful if the API has already been released to the public. I can’t think of a specific situation when this would be the preferred fix, so use your best discretion.
 
-#### Options for fixing `carbonmark` (frontend) bugs:
+#### Carbonmark App:
 
 F1. Vercel rollback
 
