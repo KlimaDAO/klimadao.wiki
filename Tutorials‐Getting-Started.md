@@ -23,8 +23,12 @@ We'll cover:
 
 ## Setting up your environment
 
+### Clone the repo
 
-
+```sh
+git clone git@github.com:KlimaDAO/klimadao.git
+cd klimadao
+```
 
 ### Node & NPM
 
@@ -34,18 +38,14 @@ Our project uses newer features of node and npm (namely [workspaces](https://doc
 
 ```sh
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+source ~/.zshrc 
 ```
 
-2. Restart your terminal 
+_Note: replace `.zshrc` with `.bash_profile` or `.bashrc` as necessary, or restart your terminal_ 
+
+2. Execute NVM
 
 ```sh
-exit
-```
-
-3. Execute NVM
-
-```sh
-cd klimadao
 nvm
 ```
 
