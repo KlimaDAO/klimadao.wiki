@@ -42,6 +42,13 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 exit
 ```
 
+3. Execute NVM
+
+```sh
+cd klimadao
+nvm
+```
+
 _We recommend using [NVM](https://github.com/nvm-sh/nvm) however if you wish to manage node versions yourself you can find the version inside `/.nvmrc` and configure it manually._
 
 
