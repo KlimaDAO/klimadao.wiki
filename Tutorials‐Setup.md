@@ -2,14 +2,15 @@
 
 Welcome to the project, we're glad you're here 🙂
 
-This tutorial is going to be a short walkthrough to get you developing and contributing to the codebase ASAP.
+This tutorial is going to be a short walkthrough to get your environment and development space setup.
 
 We'll cover:
 
-1. [Setting up your environment](#setting-up-your-environment)
-2. [Finding stuff to work on](#finding-stuff-to-work-on)
-3. [Writing some code](#writing-some-code)
-4. [Delivering your changes](#delivering-your-changes)
+1. [Cloning the repo](#clone-the-repo)
+2. [Setting up Node & NPM](#setup-node-&-npm)
+3. [Installing Dependencies](#install-dependencies)
+4. [Environment Variables](#environment-variables)
+5. [Making sure everything works](#making-sure-everything-works)
 
 > _**Assumptions**_
 >
