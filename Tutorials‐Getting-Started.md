@@ -7,10 +7,20 @@ This tutorial is going to be a short walkthrough to get you developing and contr
 We'll cover:
 
 1. [Setting up your environment](#setting-up-your-environment)
-2. Finding stuff to work on
-3. Writing some code
-4. Delivering your changes
+2. [Finding stuff to work on](#finding-stuff-to-work-on)
+3. [Writing some code](#writing-some-code)
+4. [Delivering your changes](#delivering-your-changes)
 
 ## Setting up your environment
+
+
+## Finding stuff to work on
+
+
+## Writing some code
+
+
+## Delivering your changes
+
 
 
