@@ -1,5 +1,8 @@
 - [Tutorials](wiki/Tutorials)
-  - [Getting Started](wiki/Tutorials-Getting-Started)
+  - [Setup](wiki/Tutorials-Setup)
+  - [Developing](wiki/Tutorials-Developing)
+  - [Delivering](wiki/Tutorials-Delivering)
+
 - [Explanations](wiki/Explanations)
   - [Transaction Fees](wiki/Explanations-Transaction-Fees)
 - [Home](wiki/Home)
