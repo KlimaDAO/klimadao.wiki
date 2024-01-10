@@ -53,7 +53,45 @@ nvm
 _We recommend using [NVM](https://github.com/nvm-sh/nvm) however if you wish to manage node versions yourself you can find the version inside `/.nvmrc` and configure it manually._
 
 
-### Configure Vercel
+### Install Dependencies
+Now that you have the right version of node lets install the project dependencies
+
+```sh
+npm install
+```
+
+### Environment Variables
+All of our environment variables for the project are stored as [secrets within Vercel](https://vercel.com/docs/projects/environment-variables). In order to run the project you will need to download these. 
+
+**Note if you do not have access to Vercel you will need to request these manually from someone in the project who does**
+
+1. Install vercel cli 
+
+```sh
+npm install -g vercel
+```
+
+2. Link to the relevant project 
+```sh
+vercel link
+```
+
+3. Select the following options (We will use Carbonmark as the project for this tutorial.. you will need to type "Carbonmark" at this step)
+
+```sh
+? Set up “~/klimadao”? [Y/n] y
+? Which scope should contain your project? KlimaDAO
+? Link to existing project? [y/N] y
+? What’s the name of your existing project? Carbonmark
+```
+
+4. Pull the environment variables
+
+```sh
+vercel env pull --environment development carbonmark/.env.local
+```
+
+You should now have downloaded the environment variables into the carbonmark directory.
 
 ### 
 
