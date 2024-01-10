@@ -39,10 +39,10 @@ Our project uses newer features of node and npm (namely [workspaces](https://doc
 
 ```sh
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
-source ~/.zshrc 
+source ~/.bash_profile 
 ```
 
-_Note: replace `.zshrc` with `.bash_profile` or `.bashrc` as necessary, or restart your terminal_ 
+_Note: replace `.bash_profile` with `.zshrc` or `.bashrc` as necessary, or restart your terminal_ 
 
 2. Execute NVM
 
