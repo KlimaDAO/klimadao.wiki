@@ -30,7 +30,7 @@ git clone git@github.com:KlimaDAO/klimadao.git
 cd klimadao
 ```
 
-### Node & NPM
+### Setup Node & NPM
 
 Our project uses newer features of node and npm (namely [workspaces](https://docs.npmjs.com/cli/v7/using-npm/workspaces)). So we will need to make sure you are running the correct version. 
 
@@ -52,7 +52,7 @@ nvm
 _We recommend using [NVM](https://github.com/nvm-sh/nvm) however if you wish to manage node versions yourself you can find the version inside `/.nvmrc` and configure it manually._
 
 
-### Vercel
+### Configure Vercel
 
 ### 
 
