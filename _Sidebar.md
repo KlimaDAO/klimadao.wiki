@@ -1,8 +1,5 @@
-I am a sidebar
-
+- [Tutorials](wiki/Tutorials)
+  - [Getting Started](wiki/Tutorials-GettingStarted)
 - [Home](wiki/Home)
-  - [Sub Page 1](wiki/Sub-Page-1)
-  - [Sub Page 2](wiki/Sub-Page-2)
-- [Page 2](wiki/Page-2)
-  - [Sub Page 1](wiki/Sub-Page-1)
-  - [Sub Page 2](wiki/Sub-Page-2)
+- [Home](wiki/Home)
+- [Home](wiki/Home)
