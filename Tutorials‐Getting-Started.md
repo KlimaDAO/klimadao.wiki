@@ -11,15 +11,15 @@ We'll cover:
 3. [Writing some code](#writing-some-code)
 4. [Delivering your changes](#delivering-your-changes)
 
-_**Assumptions**_
-
-In an effort to keep this tutorial as simple as possible we're going to assume a few things are already setup before starting:
-
-1. that you are developing in a "linux like" environment that is OSX, Linux or WSL.
-2. you have appropriate password protected ssh keys setup and linked with your github account
-3. your github account already has access to the project (if necessary)
-
-If any of these are not the case please endeavour to resolve them before continuing
+> _**Assumptions**_
+>
+> In an effort to keep this tutorial as simple as possible we're going to assume a few things are already setup before starting:
+>
+> 1. you are developing in a "linux like" environment that is OSX, Linux or WSL.
+> 2. you have appropriate password protected ssh keys setup and linked with your github account
+> 3. your github account already has access to the project (if necessary)
+>
+> If any of these are not the case please endeavour to resolve them before continuing
 
 ## Setting up your environment
 
@@ -42,7 +42,7 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 exit
 ```
 
-_We recommend using [NVM](https://github.com/nvm-sh/nvm) however if you wish you manage node versions yourself you can find the version inside `/.nvmrc` and configure it manually._
+_We recommend using [NVM](https://github.com/nvm-sh/nvm) however if you wish to manage node versions yourself you can find the version inside `/.nvmrc` and configure it manually._
 
 
 ### Vercel
