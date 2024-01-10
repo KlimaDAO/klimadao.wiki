@@ -91,9 +91,24 @@ vercel link
 vercel env pull --environment development carbonmark/.env.local
 ```
 
-You should now have downloaded the environment variables into the carbonmark directory.
+You should now have downloaded the environment variables into the `/carbonmark` directory.
 
-### 
+### Making sure everything works
+
+Now it's time to make sure everything has been set up correctly
+
+1. Launch Carbonmark
+
+```sh
+npm run dev-carbonmark
+```
+
+2. Navigate to `http://localhost:3002`
+
+Assuming all went well you should see the following:
+
+<img width="400" alt="image" src="https://github.com/KlimaDAO/klimadao/assets/7104689/0cbb627e-4b0b-4776-83f3-89fac949cf9e">
+
 
 ## Finding stuff to work on
 
