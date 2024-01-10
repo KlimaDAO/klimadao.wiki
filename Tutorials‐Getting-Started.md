@@ -18,7 +18,7 @@ We'll cover:
 > 1. You are developing in a "linux like" environment that is OSX, Linux or WSL.
 > 2. You have appropriate password protected ssh keys setup and linked with your github account
 > 3. Your github account already has access to the project (if necessary)
-> 4. You have access to our Vercel project
+> 4. You have access to [Vercel](https://vercel.com/klimadao)
 >
 > If any of these are not the case please endeavour to resolve them before continuing
 
