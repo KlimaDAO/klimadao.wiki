@@ -1,4 +1,4 @@
-# Tutorial - Getting Started
+# Welcome 🎉
 
 Welcome to the project 👋 we're glad you're here 🙂
 
