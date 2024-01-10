@@ -1,6 +1,6 @@
 - [Tutorials](wiki/Tutorials)
   - [Getting Started](wiki/Tutorials-GettingStarted)
 - [Explanations](wiki/Explanations)
-  - [Buy (Redeem) and Retire Fees Summary](wiki/Buy-(Redeem)-and-Retire-Fees-Summary)
+  - [Transaction Fees](wiki/Explanations-Transaction-Fees)
 - [Home](wiki/Home)
 - [Home](wiki/Home)
