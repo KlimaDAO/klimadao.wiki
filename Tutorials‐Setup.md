@@ -94,6 +94,8 @@ vercel env pull --environment development carbonmark/.env.local
 
 You should now have downloaded the environment variables into the `/carbonmark` directory.
 
+## Running the project
+
 ### Making sure everything works
 
 Now it's time to make sure everything has been set up correctly
