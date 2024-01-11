@@ -8,5 +8,6 @@
 - [Explanations](wiki/Explanations)
   - [Transaction Fees](wiki/Explanations-Transaction-Fees)
   - [Translations](wiki/Explanations-Translations)
+  - [Diagrams](wiki/Explanations-Diagrams)
 - [Home](wiki/Home)
 
