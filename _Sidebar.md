@@ -2,7 +2,7 @@ Summary
 
 - [Home](Home)
 - [Tutorials](wiki/Tutorials)
-  - [Setup](wiki/Tutorials‐Setup)
+  - [Setup](Tutorials‐Setup)
   - [Developing](Tutorials‐Developing)
   - [Delivering](wiki/Tutorials-Delivering)
 - [Reference](wiki/Reference)
