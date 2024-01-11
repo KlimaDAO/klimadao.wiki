@@ -1,0 +1,148 @@
+# Contribution & Style Guide
+## Code conventions
+
+### Margin Considered Harmful
+
+Most layouts can be accomplished with less code using `grid`. Use `<Stack />` components for vertical spacing, columns for horizontal spacing. This also maps very nicely to Figma auto-layouts, works in RTL, and doesn't require overrides for start/end elements.
+
+[https://mxstbr.com/thoughts/margin/](https://mxstbr.com/thoughts/margin/)
+
+By nesting stacks, you can accomplish a clean consistent layout with very minimal css!
+
+```css
+// 💚
+.contentContainer,
+header,
+main {
+  display: grid;
+}
+.contentContainer {
+  gap: 3.2rem;
+}
+header {
+  gap: 0.8rem;
+}
+main {
+  gap: 1.6rem;
+}
+```
+
+```tsx
+// 💚
+<div className="contentContainer">
+  <header>
+    <h1>{title}</h1>
+    <p>{subtitle}</h1>
+  </header>
+  <section>
+    {...firstSection}
+  <section>
+  <section>
+    {...secondSection}
+  <section>
+</div>
+```
+
+### Prefer plain CSS
+It's easy to do dynamic and conditional styles with `cx` ([classnames](https://github.com/JedWatson/classnames#usage)) or in some cases, [data-attributes](https://css-tricks.com/a-complete-guide-to-data-attributes/#styling).
+
+```jsx
+// example of conditional className
+<button
+  className={cx({ disabled: !!props.disabled }, styles.button)}
+/>;
+
+// example of data driven attributes
+<div
+  className={styles.colorChanger}
+  data-hex={state.hex}
+  data-variant={props.variant}
+/>;
+```
+
+### Composition > configuration
+
+Props and configs might reduce lines of code, but are difficult to refactor and lead to big complex components.
+
+```tsx
+// ❌ bad, configuration via props
+
+<MyPage
+  showHeader
+  headerTabs={[...]}
+  showFooter
+  showFooterLogo
+>
+  {content}
+</MyPage>
+```
+
+```tsx
+// 💚 good, composition of reuseable elements! 👍
+
+<PageContainer>
+  <Header>
+    <Tab />
+    <Tab />
+  </Header>
+  <Main>{content}</Main>
+  <Footer>
+    <Logo />
+  </Footer>
+</PageContainer>
+```
+
+### Do not de-structure props
+
+This helps to prevent name-clashes, demonstrate where a function or value originates, avoids big blocks of code when a component has many props, and requires less refactoring when things are renamed or removed.
+
+```tsx
+// 💚
+const MyButton = (props: MyButtonProps) => {
+  <button onClick={props.onClick}>{props.children}</button>;
+};
+```
+
+### Use an "onEvent"/"handleEvent" naming convention.
+
+I.e. props start with `on` and handlers functions start with `handle`
+
+```tsx
+// 💚
+const ClickTracker = (props) => {
+  const handleClick = (e) => {
+    trackClick(e);
+    props.onClick(e);
+  };
+
+  return <button onClick={handleClick}>Click Me</button>;
+};
+```
+
+### Provide a return type for any functions that have a return value.
+
+Example: easy to assume this is a number, but it's not! Explicit return types prevent confusion.
+
+```tsx
+// 💚
+const getQuantity = (): string => {
+  return state.quantity;
+};
+
+// 💚
+const MyButton = (props: MyButtonProps): FC<Props> => <button {...props} />;
+```
+
+### Prefer `params` objects over multiple arguments
+
+```tsx
+// 💚
+const emitEvent = (params) => {
+  props.onEvent({ id: params.id, value: params.value });
+};
+```
+
+### Prefer named exports over default exports.
+See [this article](https://basarat.gitbook.io/typescript/main-1/defaultisbad) for reasons why 'default is bad'.
+
+---
