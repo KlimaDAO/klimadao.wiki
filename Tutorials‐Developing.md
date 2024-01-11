@@ -19,17 +19,27 @@ We'll cover:
 
 ## Prep
 
-It's important that we have an understanding of the code conventions and standards for this repo so please read through the [Conventions](Reference‐Conventions) document before continuing.
+It's important that we have an understanding of the code conventions and standards for the codebase before contributing.
+
+Please read through the [Conventions](Reference‐Conventions) document before continuing.
 
 ## Working on Carbonmark
 
 ### Finding something to work on
 
-### 
+### Making our changes
+
+### Generating Translations
+
+### Creating a PR
 
 ## Working on Carbonmark-API
 
-### 
+### Adding a route
+
+### Unit Tests
+
+### Postman Tests
 
 ## 
 
