@@ -9,6 +9,7 @@
   - [Transaction Fees](wiki/Explanations-Transaction-Fees)
   - [Translations](wiki/Explanations-Translations)
   - [Diagrams](wiki/Explanations-Diagrams)
+  - [API Authentication](wiki/Explanations-API-Authentication)
 - [How Tos](wiki/How-Tos)
   - [Developing with Testnet](wiki/How‐Tos‐Developing‐with‐Testnet)
 
