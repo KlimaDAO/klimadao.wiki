@@ -1,4 +1,4 @@
-# Contribution & Style Guide
+# Contribution Standards
 ## Code conventions
 
 ### Margin Considered Harmful
