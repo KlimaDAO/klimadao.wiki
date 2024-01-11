@@ -14,12 +14,15 @@ If you're looking to get started and you don't know where to start, start here �
 If you want to quickly lookup some specific information this is the place to go
   - [Code Conventions](wiki/Reference‐Conventions)
   - [Process & Workflow](wiki/Reference-Process-&-Workflow)
+  - [API and Subgraphs](wiki/Reference-API-and-Subgraphs)
 
 ## Explanations 🗣️
 These documents provide information on how things work or the rules that govern them
   - [Transaction Fees](wiki/Explanations-Transaction-Fees)
   - [Translations](wiki/Explanations-Translations)
+  - [Diagrams](wiki/Explanations-Diagrams)
+  - [API Authentication](wiki/Explanations-API-Authentication)
 
 ## How Tos 📚
 If you want to know how to do some specific task, look here
-- [Home](wiki/Home)
+  - [Developing with Testnet](wiki/How‐Tos‐Developing‐with‐Testnet)
