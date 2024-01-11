@@ -1,4 +1,4 @@
-# Contributing
+# Code Standards
 ## Code conventions
 
 ### Margin Considered Harmful
