@@ -9,5 +9,6 @@
   - [Transaction Fees](wiki/Explanations-Transaction-Fees)
   - [Translations](wiki/Explanations-Translations)
   - [Diagrams](wiki/Explanations-Diagrams)
-- [Home](wiki/Home)
+- [How Tos](wiki/How-Tos)
+  - [Developing with Testnet](wiki/How-Tos-Developing-with-Testnet)
 
