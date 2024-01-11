@@ -3,7 +3,7 @@
   - [Developing](wiki/Tutorials-Developing)
   - [Delivering](wiki/Tutorials-Delivering)
 - [Reference](wiki/Reference)
-  - [Code Standards](wiki/Reference-Code-Standards)
+  - [Code Standards](wiki/Reference‐Code‐Standards)
 - [Explanations](wiki/Explanations)
   - [Transaction Fees](wiki/Explanations-Transaction-Fees)
 - [Home](wiki/Home)
