@@ -1,5 +1,4 @@
-# Code Standards
-## Code conventions
+# Conventions
 
 ### Margin Considered Harmful
 
