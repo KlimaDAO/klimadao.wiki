@@ -3,7 +3,7 @@ Summary
 - [Home](Home)
 - [Tutorials](wiki/Tutorials)
   - [Setup](wiki/Tutorials‐Setup)
-  - [Developing](wiki/Tutorials‐Developing)
+  - [Developing](Tutorials‐Developing)
   - [Delivering](wiki/Tutorials-Delivering)
 - [Reference](wiki/Reference)
   - [Code Conventions](wiki/Reference‐Conventions)
