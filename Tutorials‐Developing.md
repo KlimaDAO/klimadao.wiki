@@ -12,14 +12,14 @@ We'll cover:
 >
 > In an effort to keep this tutorial as simple as possible we're going to assume a few things are already setup before starting:
 >
-> 1. You have already followed the steps described in [Setup](wiki/Tutorials-Setup)
+> 1. You have already followed the steps described in the [Setup Tutorial](wiki/Tutorials-Setup)
 >
 > If any of these are not the case please endeavour to resolve them before continuing
 
 
 ## Prep
 
-< CODE STYLING >
+It's important that we have an understanding of the code conventions and standards for this repo so please read through the [Conventions](Reference‐Conventions) document before continuing.
 
 ## Working on Carbonmark
 
