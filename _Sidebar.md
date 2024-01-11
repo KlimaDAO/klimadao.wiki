@@ -5,6 +5,7 @@
 - [Reference](wiki/Reference)
   - [Code Conventions](wiki/Reference‐Conventions)
   - [Process & Workflow](wiki/Reference-Process-&-Workflow)
+  - [APIs & Subgraphs](wiki/Reference-API-and-Subgraphs)
 - [Explanations](wiki/Explanations)
   - [Transaction Fees](wiki/Explanations-Transaction-Fees)
   - [Translations](wiki/Explanations-Translations)
