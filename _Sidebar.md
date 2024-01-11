@@ -9,4 +9,4 @@
   - [Transaction Fees](wiki/Explanations-Transaction-Fees)
   - [Translations](wiki/Explanations-Translations)
 - [Home](wiki/Home)
-- [Home](wiki/Home)
+
