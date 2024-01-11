@@ -10,5 +10,5 @@
   - [Translations](wiki/Explanations-Translations)
   - [Diagrams](wiki/Explanations-Diagrams)
 - [How Tos](wiki/How-Tos)
-  - [Developing with Testnet](wiki/How-Tos-Developing-with-Testnet)
+  - [Developing with Testnet](wiki/How‐Tos‐Developing‐with‐Testnet)
 
