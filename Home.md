@@ -1,17 +1,25 @@
+# Welcome 🎉
 
+Welcome to the project, we're glad you're here 🙂
 
-## Tutorials
+Below you'll find a list of useful link to various documents in this Wiki. If there is a topic not covered in here, that you think should be, please let us know in the discussions or discord.
+
+## Tutorials 🧑‍🏫
+If you're looking to get started and you don't know where to start, start here 😉
   - [Setup](wiki/Tutorials‐Setup)
   - [Developing](wiki/Tutorials‐Developing)
   - [Delivering](wiki/Tutorials-Delivering)
 
-## Reference
+## Reference 🔎
+If you want to quickly lookup some specific information this is the place to go
   - [Code Conventions](wiki/Reference‐Conventions)
   - [Process & Workflow](wiki/Reference-Process-&-Workflow)
 
-## Explanations
+## Explanations 🗣️
+These documents provide information on how things work or the rules that govern them
   - [Transaction Fees](wiki/Explanations-Transaction-Fees)
   - [Translations](wiki/Explanations-Translations)
 
-## How Tos
+## How Tos 📚
+If you want to know how to do some specific task, look here
 - [Home](wiki/Home)
