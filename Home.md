@@ -9,8 +9,8 @@ _**Note:** If you would like to contribute to this wiki, please first read over 
 ## Tutorials 🧑‍🏫
 If you're looking to get started and you don't know where to start, start here 😉
   - [Setup](wiki/Tutorials‐Setup)
-  - [Developing](wiki/Tutorials‐Developing)
-  - [Delivering](wiki/Tutorials-Delivering)
+  - `TODO` [Developing](wiki/Tutorials‐Developing)
+  - `TODO` [Delivering](wiki/Tutorials-Delivering)
 
 ## Reference 🔎
 If you want to quickly lookup some specific information this is the place to go
@@ -27,10 +27,10 @@ These documents provide information on how things work or the rules that govern 
 
 ## How Tos 📚
 If you want to know how to do some specific task, look here
-  - TODO [Upgrading Carbonmark to a new API version]()
-  - TODO [Adding a route to Carbonmark API]()
-  - TODO [Subgraph changes and Carbonmark API]()
-  - TODO [Creating a manual release]()
-  - TODO [Rollback a deployment]()
-  - TODO [Previewing API changes in a deployment]()
+  - `TODO` [Upgrading Carbonmark to a new API version]()
+  - `TODO` [Adding a route to Carbonmark API]()
+  - `TODO` [Subgraph changes and Carbonmark API]()
+  - `TODO` [Creating a manual release]()
+  - `TODO` [Rollback a deployment]()
+  - `TODO` [Previewing API changes in a deployment]()
   - [Developing with Testnet](wiki/How‐Tos‐Developing‐with‐Testnet)
