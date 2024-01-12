@@ -4,7 +4,7 @@ Welcome to the project, we're glad you're here 🙂
 
 Below you'll find a list of useful link to various documents in this Wiki. If there is a topic not covered in here, that you think should be, please let us know in the discussions or discord and we'll endeavour to get it covered.
 
-_**Note:** If you would like to contribute to this wiki, please first read over the [Divio Documentation System](https://documentation.divio.com/introduction.html) as this wiki follows this approach._
+_**Note:** If you would like to contribute to this wiki, please first read over the [Divio Documentation System](https://documentation.divio.com/introduction.html) first as this wiki follows this approach._
 
 ## Tutorials 🧑‍🏫
 If you're looking to get started and you don't know where to start, start here 😉
