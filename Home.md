@@ -27,4 +27,10 @@ These documents provide information on how things work or the rules that govern 
 
 ## How Tos 📚
 If you want to know how to do some specific task, look here
+  - TODO [Upgrading Carbonmark to a new API version]()
+  - TODO [Adding a route to Carbonmark API]()
+  - TODO [Subgraph changes and Carbonmark API]()
+  - TODO [Creating a manual release]()
+  - TODO [Rollback a deployment]()
+  - TODO [Previewing API changes in a deployment]()
   - [Developing with Testnet](wiki/How‐Tos‐Developing‐with‐Testnet)
