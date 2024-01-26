@@ -1,8 +1,10 @@
 ## Translation / localization / i18n
 
-### Demo
+### Loom Demo
 
-[Loom](https://www.loom.com/share/31aadcd5556d44d59bf0a9cc6e3d31f8?sid=5ff9f944-958d-4c11-9f4d-12f013221321)
+_note: you will need the [loom extension](https://chromewebstore.google.com/detail/loom-%E2%80%93-screen-recorder-sc/liecbddmkiiihnedobmlmillhodjkdmb) to see this_
+
+https://www.loom.com/share/31aadcd5556d44d59bf0a9cc6e3d31f8?sid=5ff9f944-958d-4c11-9f4d-12f013221321
 
 ### Overview
 
