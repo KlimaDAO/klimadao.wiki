@@ -1,4 +1,9 @@
 ## Translation / localization / i18n
+
+### Demo
+
+https://www.loom.com/share/31aadcd5556d44d59bf0a9cc6e3d31f8?sid=5ff9f944-958d-4c11-9f4d-12f013221321
+
 For localization we use lingui.js. Lingui auto-generates source string files and writes them to the `/locale` folder.
 
 Every time a commit is added to staging, a bot will automatically extract strings and sync with our remote translation platform, `translation.io`. This is where our community of translators do their work.
