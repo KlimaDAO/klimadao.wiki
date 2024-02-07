@@ -20,7 +20,7 @@ ssh-keygen -t rsa -b 4096 -C "your_email@example.com" -f ~/.ssh/`your_key_name`
 1. Copy the SSH key to your clipboard. (_If pbcopy isn't available, install xclip or just open the file and copy its contents manually._)
 
 ```sh 
- pbcopy < ~/.ssh/`your_key_name`.pub
+pbcopy < ~/.ssh/`your_key_name`.pub
 ```
 2. Navigate to your [Github Key Settings](https://github.com/settings/keys)
 3. Click `New SSH key`.
@@ -32,12 +32,14 @@ ssh-keygen -t rsa -b 4096 -C "your_email@example.com" -f ~/.ssh/`your_key_name`
 
 1. Create a new SSH config file for your key, replacing `name-of-your-config` with an appropriate name.
 ```sh
-  touch ~/.ssh/`name-of-your-config`
+touch ~/.ssh/`name-of-your-config`
 ```
 
 2. Open the file in a text editor and add the following configuration, adjusting as necessary for your setup:
-     IdentityFile ~/.ssh/`your_key_name`
-
+     
+```sh
+echo "IdentityFile ~/.ssh/`your_key_name`" > filename.txt
+```
 
 This configuration tells SSH to use the `your_key_name` key for connections to github.com.
 
@@ -46,7 +48,7 @@ This configuration tells SSH to use the `your_key_name` key for connections to g
 2. Use the following command to set the custom SSH command for the repository. This tells Git to use the specified SSH config file for operations related to this repository.
 
 ```sh  
-  git config core.sshCommand "ssh -F ~/.ssh/`your-key-name`"
+git config core.sshCommand "ssh -F ~/.ssh/`your-key-name`"
 ```
 
 Repeat Steps 3 and 4 for each repository or SSH key you wish to configure, creating separate config files as needed.
