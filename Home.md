@@ -34,3 +34,4 @@ If you want to know how to do some specific task, look here
   - `TODO` [Rollback a deployment]()
   - `TODO` [Previewing API changes in a deployment]()
   - [Developing with Testnet](wiki/How‐Tos‐Developing‐with‐Testnet)
+  - [Setting Up Secure SSH Keys](How‐Tos‐Setting‐Up‐Secure‐SSH‐Keys)
