@@ -16,4 +16,5 @@ Summary
   - [API Authentication](Explanations-API-Authentication)
 - [How Tos](How-Tos)
   - [Developing with Testnet](How‐Tos‐Developing‐with‐Testnet)
+  - [Setting Up Secure SSH Keys](How‐Tos‐Setting‐Up‐Secure‐SSH‐Keys)
 
